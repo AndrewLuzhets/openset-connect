@@ -44,7 +44,7 @@ It depends on the dataset.
 OpenSet Connect is a 3D model library inside Blender: 100,000+ free models from five open datasets, right in your sidebar.
 
 **Can I use the models in paid or client work?**
-Most of them, yes. Almost all are CC BY 4.0 or CC0. About 1,400 Objaverse models are CC BY-NC 4.0, for personal work only, and "Commercial use only" hides them. CC0 models need no credit. CAD and AutoMate files are CC BY 4.0, whatever license the original source had.
+Most of them, yes. Almost all are CC BY 4.0 or CC0. About 1,400 Objaverse models are CC BY-NC 4.0, for personal work only, and "Commercial use only" hides them. CC0 models need no credit. CAD and AutoMate files are CC BY 4.0, whatever license the original source had. CAD and AutoMate files are CC BY 4.0, whatever license the original source had.
 
 **Do I need internet?**
 Yes, to import a model you have not added before. Browsing works offline, since the index and thumbnails are included in the add-on.
